@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://carlo-gonzalgo-nrg-concept-page.pages.dev/sitemap.xml

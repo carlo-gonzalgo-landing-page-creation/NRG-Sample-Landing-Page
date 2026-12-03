@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy | NRG Shine &amp; Shield Car Coating</title>
+<meta name="description" content="How the NRG Shine & Shield Car Coating website handles your information, the third-party services it uses, and your rights under the Philippine Data Privacy Act of 2012.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://carlo-gonzalgo-nrg-concept-page.pages.dev/privacy">
+<meta property="og:url" content="https://carlo-gonzalgo-nrg-concept-page.pages.dev/privacy">
+<link rel="icon" href="https://res.cloudinary.com/re2d2xvn/image/upload/c_fill,w_64,h_64,f_png/nrg-shine-and-shield-car-coating-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Saira:wdth,wght@100..125,400..600&display=swap">
+<style>
+:root{
+  --bg:#000; --bg-2:#0A0B0A; --surface:#111311; --line:#252A25; --line-2:#3A413A;
+  --text:#EEF2EC; --muted:#9AA398; --accent:#39FF14;
+  --display:"Chakra Petch","Arial Narrow",system-ui,sans-serif;
+  --body:"Saira",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --pad:clamp(16px, 2.6vw, 48px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:100px; -webkit-text-size-adjust:100%}
+body{margin:0; background:var(--bg); color:var(--text); font-family:var(--body); font-size:17px; line-height:1.7; overflow-x:hidden; -webkit-font-smoothing:antialiased}
+a{color:var(--accent); text-underline-offset:3px}
+a:hover{color:#7dff5f}
+:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+::selection{background:var(--accent); color:#000}
+.skip{position:absolute; left:12px; top:-100px; z-index:100; background:var(--accent); color:#000; padding:12px 18px; font-weight:600; text-decoration:none}
+.skip:focus{top:12px}
+h1,h2,h3{font-family:var(--display); font-weight:700; text-transform:uppercase; margin:0; letter-spacing:.01em; overflow-wrap:anywhere}
+.label{font-stretch:125%; font-weight:600; font-size:12px; letter-spacing:.22em; text-transform:uppercase; color:var(--muted)}
+.label.g{color:var(--accent)}
+.cut{clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
+
+/* header */
+.hdr{position:sticky; top:0; z-index:50; background:rgba(0,0,0,.92); border-bottom:1px solid var(--line)}
+.hdr-in{display:flex; align-items:center; justify-content:space-between; gap:16px; height:76px; padding-inline:var(--pad)}
+.hdr img{height:40px; width:auto; display:block}
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:48px; padding:0 22px; font-family:var(--display); font-weight:700; font-size:14px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none; background:var(--accent); color:#000; clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px); transition:filter .2s}
+.btn:hover{color:#000; filter:brightness(1.08)}
+.btn.o{background:var(--surface); color:var(--text); box-shadow:inset 0 0 0 1px var(--line-2)}
+.btn.o:hover{color:var(--accent)}
+.btn svg{width:18px; height:18px}
+@media (max-width:420px){.hdr .btn .t{display:none} .hdr .btn{padding:0 16px}}
+
+/* hero */
+.top{position:relative; overflow:hidden; padding:clamp(56px, 8vw, 104px) var(--pad) clamp(40px, 5vw, 64px); border-bottom:1px solid var(--line)}
+.top::before{content:""; position:absolute; inset:0; background-image:linear-gradient(rgba(57,255,20,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(57,255,20,.06) 1px, transparent 1px); background-size:44px 44px; -webkit-mask-image:radial-gradient(70% 90% at 80% 0%, #000, transparent 70%); mask-image:radial-gradient(70% 90% at 80% 0%, #000, transparent 70%); pointer-events:none}
+.top > *{position:relative}
+.top h1{font-size:clamp(40px, 7vw, 92px); line-height:.95; margin-top:18px}
+.top h1 span{color:var(--accent)}
+.top p{max-width:62ch; color:#C9D0C6; margin:22px 0 0; font-size:clamp(16px, 1.4vw, 19px)}
+.meta{display:flex; flex-wrap:wrap; gap:10px 28px; margin-top:28px}
+.meta div{display:flex; flex-direction:column; gap:4px}
+.meta b{font-family:var(--display); font-weight:600; text-transform:uppercase; letter-spacing:.04em; font-size:16px}
+
+/* layout */
+.body{display:grid; grid-template-columns:minmax(0,280px) minmax(0,1fr); gap:clamp(32px, 5vw, 96px); padding:clamp(40px, 6vw, 80px) var(--pad) clamp(64px, 8vw, 120px); align-items:start}
+.toc{position:sticky; top:100px; border:1px solid var(--line); background:var(--bg-2); padding:20px}
+.toc ol{list-style:none; margin:14px 0 0; padding:0; counter-reset:t; display:grid; gap:2px}
+.toc a{display:flex; gap:12px; align-items:baseline; padding:7px 0; color:var(--muted); text-decoration:none; font-size:14.5px; line-height:1.35}
+.toc a::before{counter-increment:t; content:counter(t, decimal-leading-zero); font-family:var(--display); font-weight:700; font-size:12px; color:var(--accent); flex:none}
+.toc a:hover{color:var(--text)}
+.content{max-width:78ch; min-width:0}
+.summary{background:var(--surface); border-left:3px solid var(--accent); padding:clamp(20px, 2.4vw, 32px); margin-bottom:56px}
+.summary h2{font-size:22px; margin-bottom:14px}
+.summary ul{margin:0; padding:0; list-style:none; display:grid; gap:10px}
+.summary li{display:grid; grid-template-columns:18px minmax(0,1fr); gap:12px; color:#C9D0C6}
+.summary li::before{content:""; width:10px; height:10px; margin-top:9px; background:var(--accent); clip-path:polygon(30% 0,100% 0,100% 70%,70% 100%,0 100%,0 30%)}
+section{padding-top:8px; margin-bottom:48px}
+section h2{display:flex; align-items:baseline; gap:14px; font-size:clamp(22px, 2.2vw, 30px); line-height:1.15; padding-bottom:14px; border-bottom:1px solid var(--line); margin-bottom:18px}
+section h2 .n{font-size:14px; color:var(--accent); letter-spacing:.1em; flex:none}
+section h3{font-size:18px; margin:24px 0 8px; letter-spacing:.03em}
+section p{margin:0 0 14px; color:#C9D0C6}
+section ul{margin:0 0 14px; padding-left:20px; color:#C9D0C6}
+section li{margin-bottom:8px}
+section li::marker{color:var(--accent)}
+strong{color:var(--text); font-weight:600}
+.tp{display:grid; gap:10px; margin:6px 0 16px}
+.tp div{display:grid; grid-template-columns:minmax(0,170px) minmax(0,1fr); gap:6px 20px; padding:16px 18px; background:var(--surface); border:1px solid var(--line)}
+.tp b{font-family:var(--display); font-weight:600; text-transform:uppercase; letter-spacing:.04em; font-size:15px; line-height:1.4}
+.tp span{color:#C9D0C6; font-size:15.5px; line-height:1.6}
+.contact{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:10px; margin:10px 0 18px}
+.contact a, .contact div{display:flex; flex-direction:column; gap:4px; padding:16px 18px; background:var(--surface); border:1px solid var(--line); text-decoration:none; color:var(--text); min-width:0}
+.contact a:hover{border-color:var(--accent)}
+.contact b{font-family:var(--display); font-weight:600; text-transform:uppercase; font-size:15px; letter-spacing:.03em; overflow-wrap:anywhere}
+.note{font-size:14px; color:var(--muted)}
+
+/* footer */
+.ftr{border-top:1px solid var(--line); padding:28px var(--pad) calc(28px + env(safe-area-inset-bottom)); display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; font-size:13.5px; color:var(--muted)}
+.ftr a{color:var(--muted)} .ftr a:hover{color:var(--accent)}
+
+@media (max-width:960px){
+  .body{grid-template-columns:minmax(0,1fr)}
+  .toc{position:relative; top:0}
+  .toc ol{grid-template-columns:repeat(2, minmax(0,1fr)); column-gap:20px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .toc ol{grid-template-columns:minmax(0,1fr)}
+  .tp div{grid-template-columns:minmax(0,1fr)}
+  .contact{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a href="/" aria-label="NRG Shine &amp; Shield Car Coating home"><img src="https://res.cloudinary.com/re2d2xvn/image/upload/e_trim:20/h_80,f_auto,q_auto/nrg-shine-and-shield-car-coating-logo.jpg" alt="NRG Shine &amp; Shield Car Coating" width="199" height="80"></a>
+    <a class="btn o" href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg><span class="t">Back to site</span></a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="top">
+    <span class="label g">Legal · Data privacy</span>
+    <h1>Privacy <span>Policy</span></h1>
+    <p>This page explains what information the NRG Shine &amp; Shield Car Coating website handles, which outside services it relies on, and the rights you have under the Philippine Data Privacy Act of 2012.</p>
+    <div class="meta">
+      <div><span class="label">Effective date</span><b>December 3, 2026</b></div>
+      <div><span class="label">Last updated</span><b>December 3, 2026</b></div>
+      <div><span class="label">Applies to</span><b>This website</b></div>
+    </div>
+  </div>
+
+  <div class="body">
+    <nav class="toc" aria-label="On this page">
+      <span class="label">On this page</span>
+      <ol>
+        <li><a href="#who">Who we are</a></li>
+        <li><a href="#collect">What we collect</a></li>
+        <li><a href="#fix">The “Find your fix” tool</a></li>
+        <li><a href="#use">How we use your information</a></li>
+        <li><a href="#third">Third-party services</a></li>
+        <li><a href="#cookies">Cookies &amp; tracking</a></li>
+        <li><a href="#share">Sharing</a></li>
+        <li><a href="#keep">Retention &amp; security</a></li>
+        <li><a href="#rights">Your rights</a></li>
+        <li><a href="#minors">Minors</a></li>
+        <li><a href="#changes">Changes to this policy</a></li>
+        <li><a href="#contact">Contact us</a></li>
+      </ol>
+    </nav>
+
+    <div class="content">
+      <div class="summary cut">
+        <h2>The short version</h2>
+        <ul>
+          <li>This website has no sign-up, no login and no form that sends your details to us.</li>
+          <li>We don’t set cookies, and we don’t use analytics, advertising pixels or tracking tools.</li>
+          <li>We only receive personal information when you choose to contact us by Messenger, Facebook or phone.</li>
+          <li>We use what you send us to answer you, give quotes and book your service. We never sell it.</li>
+          <li>You can ask us at any time to show, correct or delete the information we have about you.</li>
+        </ul>
+      </div>
+
+      <section id="who">
+        <h2><span class="n">01</span>Who we are</h2>
+        <p><strong>NRG Shine &amp; Shield Car Coating</strong> (“NRG”, “we”, “us”) is an auto care shop offering paint protection film, ceramic and graphene coating, paint correction, repaint, auto body repair and detailing services. We are located at Santa Maria Village / Lazareto, Calapan City, Oriental Mindoro, Philippines.</p>
+        <p>For the purposes of the Data Privacy Act of 2012 (Republic Act No. 10173), NRG is the personal information controller for the information you share with us through the channels described in this policy.</p>
+      </section>
+
+      <section id="collect">
+        <h2><span class="n">02</span>What we collect</h2>
+        <h3>Information you choose to send us</h3>
+        <p>When you message us on Messenger or Facebook, call us, or text us, we receive the information you decide to share, such as:</p>
+        <ul>
+          <li>your name or Facebook profile name, and your phone number;</li>
+          <li>your car’s make, model, year and color;</li>
+          <li>photos or videos of your car and a description of its condition;</li>
+          <li>your preferred schedule and any other details you include in your message.</li>
+        </ul>
+        <h3>Information this website collects by itself</h3>
+        <p>None. The website does not ask for your name, email or phone number, and it has no form that submits data to us. It does not store anything about you in your browser.</p>
+        <h3>Technical information handled by our providers</h3>
+        <p>Like every website, when you open this page your browser connects to the services that deliver it (see <a href="#third">Third-party services</a>). Those services may process technical details such as your IP address, browser type, device type and the pages or files requested, so they can deliver content and protect against abuse. We do not use this information to identify you.</p>
+      </section>
+
+      <section id="fix">
+        <h2><span class="n">03</span>The “Find your fix” tool</h2>
+        <p>The “Find your fix” section helps you pick the right service and prepares a quote request for you. Here is exactly what happens:</p>
+        <ul>
+          <li>The problem you select and the car model you type stay inside your browser. They are not sent to us or to anyone else.</li>
+          <li>When you press <strong>Copy &amp; open Messenger</strong>, the message is copied to your device’s clipboard and Messenger opens in a new tab.</li>
+          <li>Nothing reaches us until you paste the message into Messenger and send it yourself. You can edit or delete it before sending.</li>
+        </ul>
+      </section>
+
+      <section id="use">
+        <h2><span class="n">04</span>How we use your information</h2>
+        <p>We use the information you send us only to:</p>
+        <ul>
+          <li>reply to your questions and give you a quote;</li>
+          <li>schedule, carry out and follow up on the service you booked;</li>
+          <li>keep basic records of the work done on your car;</li>
+          <li>meet legal, tax or accounting obligations that apply to our business.</li>
+        </ul>
+        <p>We will ask for your permission before using photos or videos of your car in our posts or on this website.</p>
+      </section>
+
+      <section id="third">
+        <h2><span class="n">05</span>Third-party services</h2>
+        <p>This website uses the following outside services to work. Each one has its own privacy policy, which applies to the information it handles.</p>
+        <div class="tp">
+          <div><b>Cloudflare Pages</b><span>Hosts this website. Processes standard server and security logs (such as IP address and browser type) to deliver the page and protect it from attacks. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare privacy policy</a></span></div>
+          <div><b>Cloudinary</b><span>Stores and delivers the photos and videos on this page. Receives technical request details when your browser loads them. <a href="https://cloudinary.com/privacy" target="_blank" rel="noopener">Cloudinary privacy policy</a></span></div>
+          <div><b>Google Fonts</b><span>Provides the fonts used on this page. Receives technical request details when the fonts load. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google privacy policy</a></span></div>
+          <div><b>Google Maps</b><span>Shows the embedded map of our location. When the map loads, Google may set cookies and collect information under its own policy. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google privacy policy</a></span></div>
+          <div><b>Meta (Facebook &amp; Messenger)</b><span>Our Facebook page and Messenger links open Meta’s services. Anything you share there is also handled under Meta’s policy. <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta privacy policy</a></span></div>
+        </div>
+      </section>
+
+      <section id="cookies">
+        <h2><span class="n">06</span>Cookies &amp; tracking</h2>
+        <p>This website does not set its own cookies and does not use analytics, advertising pixels, fingerprinting or other tracking tools. The embedded Google Map and the services listed above may set or read their own cookies when they load. You can block or clear cookies in your browser settings; the rest of this website will keep working.</p>
+      </section>
+
+      <section id="share">
+        <h2><span class="n">07</span>Sharing</h2>
+        <p>We do not sell, rent or trade your personal information. We only share it when needed to serve you (for example, with a supplier of parts or materials for your job, limited to what they need), or when required by law, a court order or a government authority.</p>
+      </section>
+
+      <section id="keep">
+        <h2><span class="n">08</span>Retention &amp; security</h2>
+        <p>We keep the messages, photos and records you send us only as long as we need them to serve you, keep reasonable records of our work, and meet legal requirements. After that, we delete them or ask the platform holding them to do so where we can.</p>
+        <p>We take reasonable organizational and technical steps to protect your information, such as limiting access to our business accounts to authorized staff. No method of sending or storing information online is completely secure, so please avoid sending sensitive personal information (such as ID numbers or bank details) through chat.</p>
+      </section>
+
+      <section id="rights">
+        <h2><span class="n">09</span>Your rights</h2>
+        <p>Under the Data Privacy Act of 2012, you have the right to:</p>
+        <ul>
+          <li><strong>Be informed</strong> about whether and how your personal information is being processed;</li>
+          <li><strong>Access</strong> the personal information we hold about you;</li>
+          <li><strong>Object</strong> to the processing of your information;</li>
+          <li><strong>Correct</strong> information that is inaccurate or incomplete;</li>
+          <li><strong>Erasure or blocking</strong> of your information when it is no longer needed or was processed unlawfully;</li>
+          <li><strong>Data portability</strong>, to get a copy of your information in a commonly used format;</li>
+          <li><strong>Damages</strong>, if you are harmed by inaccurate, incomplete or unlawfully obtained information;</li>
+          <li><strong>File a complaint</strong> with the National Privacy Commission (<a href="https://privacy.gov.ph" target="_blank" rel="noopener">privacy.gov.ph</a>).</li>
+        </ul>
+        <p>To use any of these rights, contact us using the details below. We may ask you to confirm your identity before acting on your request.</p>
+      </section>
+
+      <section id="minors">
+        <h2><span class="n">10</span>Minors</h2>
+        <p>Our services are meant for vehicle owners and their authorized representatives. We do not knowingly collect personal information from anyone under 18. If you believe a minor has sent us personal information, please contact us so we can delete it.</p>
+      </section>
+
+      <section id="changes">
+        <h2><span class="n">11</span>Changes to this policy</h2>
+        <p>We may update this policy when our website, services or the law changes. The “Last updated” date at the top of this page shows when it was last revised. Significant changes will be posted here before they take effect.</p>
+      </section>
+
+      <section id="contact">
+        <h2><span class="n">12</span>Contact us</h2>
+        <p>For questions about this policy or your personal information, reach us through any of these:</p>
+        <div class="contact">
+          <a class="cut" href="https://m.me/MDRO.STRTS" target="_blank" rel="noopener"><span class="label">Messenger</span><b>Message NRG</b></a>
+          <a class="cut" href="tel:+639981358835"><span class="label">Call or text</span><b>0998 135 8835</b></a>
+          <a class="cut" href="https://www.facebook.com/MDRO.STRTS" target="_blank" rel="noopener"><span class="label">Facebook</span><b>NRG Shine &amp; Shield</b></a>
+        </div>
+        <p class="note">Visit us at Santa Maria Village / Lazareto, Calapan City, Oriental Mindoro. Open Monday to Sunday, 8:00 AM to 7:00 PM.</p>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="ftr">
+  <span>© <span id="yr">2026</span> NRG Shine &amp; Shield Car Coating</span>
+  <span><a href="/">Back to home</a> · Website by <a href="https://carlogonzalgo.pages.dev/" target="_blank" rel="noopener">Carlo Gonzalgo</a></span>
+</footer>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -695,6 +695,7 @@ p{margin:0}
 .gal .gcta svg.big .neon use{fill:none; stroke:#000; stroke-width:2.6; vector-effect:non-scaling-stroke; opacity:0; animation:nChase 3.6s step-end infinite}
 .gal .gcta svg.big .neon use:nth-child(2){animation-delay:1.2s}
 .gal .gcta svg.big .neon use:nth-child(3){animation-delay:2.4s}
+@keyframes nCalm{0%,100%{opacity:0} 50%{opacity:1}}
 @keyframes nChase{0%{opacity:1} 33.33%,100%{opacity:0}}
 /* Pause when off screen or menu closed */
 .off .neon use, .mnav:not(.open) .neon use{animation-play-state:paused !important}
@@ -703,7 +704,14 @@ p{margin:0}
   *:not(.ticker-track),*::before,*::after{animation-duration:.001ms!important; animation-iteration-count:1!important; transition-duration:.001ms!important; scroll-behavior:auto!important}
   .rv{opacity:1; transform:none}
   .nrg-art use.current{display:none}
-  .nrg-art .neon use, .mnav-nrg .neon use{animation:none !important; opacity:0}
+  /* Reduced motion: no flicker, tracing or moving spark, only a slow, gentle brighten-and-dim (opacity only) */
+  .nrg-art .neon use, .mnav-nrg .neon use{stroke-dasharray:none; animation:nCalm 8s ease-in-out infinite !important}
+  .neon.ignite use:nth-child(2), .neon.charge use:nth-child(2), .mnav-nrg .neon use:nth-child(2){animation-delay:-1.4s !important}
+  .neon.ignite use:nth-child(3), .neon.charge use:nth-child(3), .mnav-nrg .neon use:nth-child(3){animation-delay:-2.8s !important}
+  .neon.breathe use{animation-duration:11s !important} .neon.breathe use:nth-child(1){animation-delay:-5.5s !important}
+  .neon.draw use{animation-duration:6s !important} .neon.draw use:nth-child(2){animation-delay:-3s !important}
+  .neon.charge use{animation-duration:9s !important}
+  .off .neon use, .mnav:not(.open) .neon use{animation-play-state:paused !important}
   .gal .gcta svg.big .neon use{animation:none; opacity:0}
 }
 </style>
